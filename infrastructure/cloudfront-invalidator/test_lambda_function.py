@@ -19,6 +19,7 @@ class RuntimeConfigurationTests(unittest.TestCase):
         self.assertEqual(config, {
             "FunctionName": "invalidateCloudFrontCache-hackingreact-io",
             "Runtime": "python3.13",
+            "Timeout": 30,
         })
 
 
